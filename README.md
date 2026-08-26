@@ -21,9 +21,7 @@ This project captures the iconic, minimalist, and retro-futuristic aesthetic of 
 ---
 
 ## 📸 Preview
-
-*(Tip: Add a high-quality GIF or screenshot of your clone in action here)*
-![Project Preview](placeholder-image-link.png)
+<img width="800" height="586" alt="ezgif-58cd3b4da6abbdb3" src="https://github.com/user-attachments/assets/a4823524-6816-487b-9295-1fa41f732242" />
 
 ---
 
@@ -49,4 +47,4 @@ Since this project uses no external libraries or build tools, running it locally
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yourusername/nothing-website-clone.git](https://github.com/yourusername/nothing-website-clone.git)
+   git clone [https://github.com/mr-mudgal/Nothing-website-replica.git](https://github.com/mr-mudgal/Nothing-website-replica.git)
