@@ -1,0 +1,212 @@
+::-webkit-scrollbar {
+    display: none;
+}
+@font-face{
+    font-family: 'Ndot';
+    src: url('Ndot-55.otf');
+}
+
+body {
+    background: black;
+    color: white;
+    overflow-x: hidden;
+    user-select: none;
+    margin: 20px;
+    font-family: "Courier New", monospace;
+    font-size: larger;
+}
+
+button {
+    font-size: 20px;
+    border-radius: 17px;
+    background: #002f6c;
+    border: 0;
+    color: white
+}
+
+header div {
+    margin-top: -85px;
+    position: fixed;
+    text-align: right;
+    width: 97.2%;
+    font-size: 30px;
+}
+
+nav {
+    border-radius: 100px;
+    border-style: dotted;
+    border-width: 5px;
+    border-color: red;
+    backdrop-filter: blur(3px);
+    z-index: 1;
+}
+
+nav p {
+    color: white;
+    display: inline;
+}
+
+nav button {
+    background: red;
+    font-size: unset;
+    border-radius: 6px;
+    font-family: Ndot, monospace;
+}
+
+nav hr {
+    border-top-style: dotted;
+    border-top-width: 5px;
+    border-bottom-width: 0;
+    border-right-width: 0;
+    border-left-width: 0;
+    margin: 5px 10px;
+    padding: 0;
+}
+
+ul {
+    list-style: none;
+    margin: 10px 0;
+    padding: 0;
+}
+
+ul li {
+    display: inline-block;
+    position: relative;
+    margin: 0 20px;
+}
+
+ul li ul.dropdown li {
+    display: block;
+    padding: 0;
+    margin: 0 10px;
+    font-family: Ndot, monospace;
+}
+
+ul li ul.dropdown-acc li {
+    display: block;
+    padding: 0;
+    margin: 0 10px;
+    font-family: Ndot, monospace;
+}
+
+ul li ul.dropdown {
+    text-align: left;
+    width: fit-content;
+    background: #002f6c;
+    position: absolute;
+    display: none;
+    margin-top: 0;
+    margin-left: -60%;
+    padding: 15px 0;
+    border-radius: 7px;
+    z-index: 2;
+}
+
+ul li ul.dropdown-acc {
+    text-align: left;
+    width: fit-content;
+    background: #002f6c;
+    margin-top: 0;
+    position: absolute;
+    display: none;
+    margin-left: -0.5%;
+    padding: 15px 0;
+    border-radius: 7px;
+    z-index: 2;
+}
+
+ul li:hover button {
+    background: none;
+}
+
+ul li:hover ul.dropdown {
+    display: block;
+}
+
+ul li:hover ul.dropdown-acc {
+    display: block;
+}
+
+ul li ul.dropdown-acc li:hover {
+    background: black;
+    border-radius: 7px;
+    padding: 0 0 0 5px;
+    margin: 0 5px;
+}
+
+ul li ul.dropdown li:hover {
+    background: black;
+    border-radius: 7px;
+    padding: 0 0 0 5px;
+    margin: 0 10px 0 5px;
+}
+
+footer {
+    font-family: Ndot, monospace;
+}
+
+.con-ele p {
+    color: white;
+    margin-left: 25px;
+    display: block;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.con-ele p:hover {
+    text-decoration: 2px red dotted underline;
+    text-underline-offset: 5px;
+}
+
+.XX {
+    text-align: right;
+    margin-top: -3.8%;
+    margin-left: 95%;
+    padding: 0;
+    margin-bottom: 30px;
+    transform: rotate(90deg);
+}
+
+footer hr {
+    border-top-width: 4px;
+    border-top-style: dotted;
+    border-top-color: #002f6c;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+    margin-top: 40px;
+}
+
+footer div {
+    margin-bottom: -10px;
+    margin-top: 10px;
+}
+
+footer p {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+footer p:hover {
+    cursor: pointer;
+}
+
+#loc-nested {
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 2px;
+    margin-left: 10px;
+}
+
+#loc-nested:hover {
+     cursor: pointer;
+}
+
+.prds {
+    margin-top: 100px;
+}
+
+#pure {
+    text-align: center;
+    margin: -53px 0;
+}
