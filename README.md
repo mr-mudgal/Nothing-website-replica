@@ -48,3 +48,8 @@ Since this project uses no external libraries or build tools, running it locally
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/mr-mudgal/Nothing-website-replica.git](https://github.com/mr-mudgal/Nothing-website-replica.git)
+
+---
+<p align="center">Thank You</p>
+<pre align="center">⎬coded by⎨ ⌘‣ <a href="https://github.com/mr-mudgal" style="color: green; text-decoration: none">Mr. Mudgal</a> | <a href="https://linkedin.com/in/mr-mudgal" style="color: green; text-decoration: none">LinkedIn</a><br>Code with Intent;<br>Ship with Reliability.</pre>
+
